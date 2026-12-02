@@ -1,0 +1,36 @@
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local editor configuration
+.idea/
+.vs/
+.vscode/settings.local.json
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+venv*/
+.pytest_cache/
+
+# JavaScript
+node_modules/
+
+# Generated files
+build/
+dist/
+coverage/
+*.log
+*.tmp
